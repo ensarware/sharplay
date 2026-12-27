@@ -11,7 +11,7 @@ See the **Releases** tab for prebuilt Windows binaries.
 - Equalizer and audio settings
 - Minimize to system tray and optional Discord Rich Presence
 
-## Building (Windows 10/11)
+## Building  Windows 10/11(x64)
 1. Install Rust via [rustup.rs](https://rustup.rs) (`stable`, `x86_64-pc-windows-msvc`).
 2. Install the "Desktop development with C++" workload from Visual Studio Build Tools.
 3. In the project directory:
