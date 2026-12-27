@@ -1,19 +1,19 @@
 # Sharplay
 
-Windows 10/11 için Rust ve `rodio` tabanlı, yerel MP3 arşivlerine odaklı masaüstü müzik oynatıcı.
+A desktop music player for Windows 10/11 built in Rust with `rodio`, focused on local MP3 archives.
 
-## İndirme
-Hazır Windows sürümü için **Releases** sekmesine bakın.
+## Downloads
+See the **Releases** tab for prebuilt Windows binaries.
 
-## Özellikler
-- Yerel MP3 arşivi (keşfet, şarkılar, listeler, sanatçı, favoriler, son dinlenenler)
-- Oynatma kuyruğu, boşluksuz çalma, yumuşak geçiş ve çapraz geçiş
-- Ekolayzır ve ses ayarları
-- Sistem tepsisine küçültme ve isteğe bağlı Discord Rich Presence
+## Features
+- Local MP3 library (discover, tracks, playlists, artists, favorites, recently played)
+- Playback queue, gapless playback, smooth transitions, and crossfade
+- Equalizer and audio settings
+- Minimize to system tray and optional Discord Rich Presence
 
-## Derleme (Windows 10/11)
-1. [rustup.rs](https://rustup.rs) üzerinden Rust'ı kurun (`stable`, `x86_64-pc-windows-msvc`).
-2. Visual Studio Build Tools içinden "Desktop development with C++" bileşenini kurun.
-3. Proje klasöründe:
+## Building (Windows 10/11)
+1. Install Rust via [rustup.rs](https://rustup.rs) (`stable`, `x86_64-pc-windows-msvc`).
+2. Install the "Desktop development with C++" workload from Visual Studio Build Tools.
+3. In the project directory:
    ```powershell
    cargo build --release
