@@ -10,6 +10,7 @@ See the **Releases** tab for prebuilt Windows binaries.
 - Playback queue, gapless playback, smooth transitions, and crossfade
 - Equalizer and audio settings
 - Minimize to system tray and optional Discord Rich Presence
+- Supported formats: MP3, FLAC, WAV, OGG Vorbis, AAC/ALAC (`.m4a`, `.m4b`, `.mp4`, `.aac`), and AIFF (Opus and WMA are not supported)
 
 ## Building  Windows 10/11(x64)
 1. Install Rust via [rustup.rs](https://rustup.rs) (`stable`, `x86_64-pc-windows-msvc`).
