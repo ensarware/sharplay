@@ -1,4 +1,4 @@
-# Sharplay
+# Sharplay-Play music lightly!
 
 A desktop music player for Windows 10/11 built in Rust with `rodio`, focused on local MP3 archives.
 
